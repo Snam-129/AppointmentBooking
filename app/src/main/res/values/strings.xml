@@ -41,15 +41,15 @@
     <!-- Chi tiết -->
     <string name="title_detail">Chi tiết lịch hẹn</string>
     <string name="hero_code">MÃ LỊCH %1$s</string>
-    <string name="hero_datetime">📅 %1$s    🕘 %2$s</string>
+    <string name="hero_datetime">%1$s    🕘 %2$s</string>
     <string name="tbl_customer">TÊN KHÁCH HÀNG</string>
     <string name="tbl_service">DỊCH VỤ</string>
     <string name="tbl_date">NGÀY</string>
     <string name="tbl_time">GIỜ</string>
     <string name="tbl_code">MÃ LỊCH</string>
     <string name="tbl_status">TRẠNG THÁI</string>
-    <string name="btn_cancel_appt">🗑 Hủy lịch</string>
-    <string name="btn_edit">✎ Sửa lịch</string>
+    <string name="btn_cancel_appt">Hủy lịch</string>
+    <string name="btn_edit">Sửa lịch</string>
 
     <!-- Trạng thái -->
     <string name="status_booked">Sắp diễn ra</string>
