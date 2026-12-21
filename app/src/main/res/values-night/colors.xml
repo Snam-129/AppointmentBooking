@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0F1115</color>
+    <color name="card">#181B21</color>
+    <color name="line">#2A2E36</color>
+    <color name="text">#F2F2F2</color>
+    <color name="hint">#9CA3AF</color>
+    <color name="accent">#5B8DEF</color>
+    <color name="on_accent">#0B1020</color>
+    <color name="tint">#1C2A4A</color>
+    <color name="ok">#81C784</color>
+    <color name="ok_tint">#1B2D1D</color>
+    <color name="bad">#EF9A9A</color>
+    <color name="bad_tint">#3A1F1F</color>
+    <color name="warn">#F59E0B</color>
+    <color name="hero_chip">#33000000</color>
+</resources>

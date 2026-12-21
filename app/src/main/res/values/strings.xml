@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lịch Hẹn Tư Vấn</string>
+
+    <!-- Home -->
+    <string name="eyebrow">BẢN ĐIỀU PHỐI LỊCH HẸN · 8:00 – 17:00</string>
+    <string name="home_title">Lịch Hẹn Tư Vấn</string>
+    <string name="tile_total">Tổng</string>
+    <string name="tile_today">Hôm nay</string>
+    <string name="tile_upcoming">Sắp tới</string>
+    <string name="tile_done">Đã xong</string>
+    <string name="tile_cancelled">Đã hủy</string>
+    <string name="home_note">Bấm vào một ô số liệu để lọc nhanh theo trạng thái.\nBấm vào một tuần để xem lịch. Nhấn giữ một lịch để hủy nhanh.</string>
+    <string name="week_label">TUẦN %1$d</string>
+    <string name="week_count">%1$d lịch hẹn</string>
+    <string name="week_empty">Không có lịch trong tuần này</string>
+    <string name="btn_new">＋ Đặt lịch hẹn</string>
+    <string name="theme_to_dark">Tối</string>
+    <string name="theme_to_light">Sáng</string>
+    <string name="row_sub">%1$s · %2$s</string>
+
+    <!-- Menu -->
+    <string name="menu_add">Đặt lịch hẹn</string>
+    <string name="menu_sample">Thêm dữ liệu mẫu</string>
+    <string name="menu_clear">Xóa tất cả lịch</string>
+
+    <!-- Đặt lịch -->
+    <string name="title_booking">Đặt lịch hẹn</string>
+    <string name="title_edit">Sửa lịch hẹn</string>
+    <string name="label_customer">Tên khách hàng</string>
+    <string name="hint_customer">Ví dụ: Nguyễn Thị Lan</string>
+    <string name="label_service">Dịch vụ</string>
+    <string name="label_date">Ngày</string>
+    <string name="label_time">Giờ</string>
+    <string name="label_time_sub"> · Khung giờ làm việc</string>
+    <string name="date_format">Ngày %1$s</string>
+    <string name="other_time">Chọn giờ khác</string>
+    <string name="other_time_set">Giờ đã chọn: %1$s (bấm để đổi)</string>
+    <string name="btn_save">Lưu lịch hẹn</string>
+
+    <!-- Chi tiết -->
+    <string name="title_detail">Chi tiết lịch hẹn</string>
+    <string name="hero_code">MÃ LỊCH %1$s</string>
+    <string name="hero_datetime">📅 %1$s    🕘 %2$s</string>
+    <string name="tbl_customer">TÊN KHÁCH HÀNG</string>
+    <string name="tbl_service">DỊCH VỤ</string>
+    <string name="tbl_date">NGÀY</string>
+    <string name="tbl_time">GIỜ</string>
+    <string name="tbl_code">MÃ LỊCH</string>
+    <string name="tbl_status">TRẠNG THÁI</string>
+    <string name="btn_cancel_appt">🗑 Hủy lịch</string>
+    <string name="btn_edit">✎ Sửa lịch</string>
+
+    <!-- Trạng thái -->
+    <string name="status_booked">Sắp diễn ra</string>
+    <string name="status_done">Đã xong</string>
+    <string name="status_cancelled">Đã hủy</string>
+
+    <!-- Lỗi nhập liệu -->
+    <string name="error_name_empty">Vui lòng nhập tên khách hàng</string>
+    <string name="error_name_long">Tên không quá 50 ký tự</string>
+    <string name="error_time_missing">Vui lòng chọn giờ</string>
+    <string name="error_invalid_datetime">Ngày giờ không hợp lệ</string>
+    <string name="error_outside_hours">Ngoài giờ làm việc 08:00 – 17:00</string>
+    <string name="error_past">Không thể đặt lịch trong quá khứ</string>
+    <string name="error_conflict_title">Trùng lịch</string>
+    <string name="error_conflict">Dịch vụ \"%1$s\" đã có lịch vào %3$s ngày %2$s. Vui lòng chọn khung giờ khác.</string>
+    <string name="error_save_failed">Lưu lịch hẹn thất bại</string>
+
+    <!-- Xác nhận -->
+    <string name="confirm_title">Xác nhận</string>
+    <string name="confirm_booking_msg">Đặt lịch cho %1$s\nDịch vụ: %2$s\nNgày %3$s lúc %4$s?</string>
+    <string name="confirm_update_msg">Cập nhật lịch cho %1$s\nDịch vụ: %2$s\nNgày %3$s lúc %4$s?</string>
+    <string name="confirm_cancel_msg">Bạn có chắc muốn hủy lịch hẹn của %1$s?</string>
+    <string name="confirm_clear_msg">Xóa toàn bộ lịch hẹn? Thao tác này không thể hoàn tác.</string>
+    <string name="btn_yes">Đồng ý</string>
+    <string name="btn_no">Không</string>
+    <string name="btn_ok">OK</string>
+
+    <!-- Thông báo -->
+    <string name="msg_booked_success">Đặt lịch thành công!</string>
+    <string name="msg_updated">Đã cập nhật lịch hẹn</string>
+    <string name="msg_cancelled">Đã hủy lịch hẹn</string>
+    <string name="msg_only_booked_cancel">Chỉ hủy được lịch đang ở trạng thái Sắp diễn ra</string>
+    <string name="msg_sample_added">Đã thêm dữ liệu mẫu</string>
+    <string name="msg_cleared">Đã xóa tất cả lịch</string>
+
+    <string name="cd_close">Đóng</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_more">Tùy chọn</string>
+
+    <string-array name="services">
+        <item>Tư vấn tài chính</item>
+        <item>Tư vấn pháp lý</item>
+        <item>Khám sức khỏe</item>
+        <item>Tư vấn nghề nghiệp</item>
+    </string-array>
+</resources>
