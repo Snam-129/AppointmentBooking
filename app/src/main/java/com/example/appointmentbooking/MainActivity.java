@@ -278,7 +278,11 @@ public class MainActivity extends AppCompatActivity {
             });
             // Nhấn giữ: hủy nhanh (tương tác bổ sung)
             row.setOnLongClickListener(v -> {
-                confirmCancel(a);
+                if (Appointment.STATUS_CANCELLED.equals(a.getStatus())) {
+                    confirmDelete(a);
+                } else {
+                    confirmCancel(a);
+                }
                 return true;
             });
             panel.addView(row);
@@ -320,6 +324,26 @@ public class MainActivity extends AppCompatActivity {
                     loadData();
                 })
                 .setNegativeButton(R.string.btn_no, null)
+                .show();
+    }
+
+    private void confirmDelete(Appointment a) {
+        new AlertDialog.Builder(this)
+                .setTitle("Xóa lịch hẹn")
+                .setMessage("Bạn có chắc chắn muốn xóa lịch hẹn này không?")
+                .setPositiveButton("Xóa", (dialog, which) -> {
+                    db.delete(a.getId());
+
+                    Toast.makeText(
+                            this,
+                            "Đã xóa lịch hẹn",
+                            Toast.LENGTH_SHORT
+                    ).show();
+                    loadData();
+
+
+                })
+                .setNegativeButton("Không", null)
                 .show();
     }
 
