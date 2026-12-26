@@ -329,21 +329,21 @@ public class MainActivity extends AppCompatActivity {
 
     private void confirmDelete(Appointment a) {
         new AlertDialog.Builder(this)
-                .setTitle("Xóa lịch hẹn")
-                .setMessage("Bạn có chắc chắn muốn xóa lịch hẹn này không?")
-                .setPositiveButton("Xóa", (dialog, which) -> {
+                .setTitle(R.string.confirm_delete)
+                .setMessage(getString(R.string.confirm_delete_msg, a.getCustomerName()))
+                .setPositiveButton(R.string.btn_yes, (dialog, which) -> {
                     db.delete(a.getId());
 
                     Toast.makeText(
                             this,
-                            "Đã xóa lịch hẹn",
+                            R.string.msg_detele,
                             Toast.LENGTH_SHORT
                     ).show();
                     loadData();
 
 
                 })
-                .setNegativeButton("Không", null)
+                .setNegativeButton(R.string.btn_no, null)
                 .show();
     }
 

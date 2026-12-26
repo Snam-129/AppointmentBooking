@@ -69,17 +69,21 @@
 
     <!-- Xác nhận -->
     <string name="confirm_title">Xác nhận</string>
+    <string name="confirm_delete">Xóa lịch hẹn</string>
     <string name="confirm_booking_msg">Đặt lịch cho %1$s\nDịch vụ: %2$s\nNgày %3$s lúc %4$s?</string>
     <string name="confirm_update_msg">Cập nhật lịch cho %1$s\nDịch vụ: %2$s\nNgày %3$s lúc %4$s?</string>
     <string name="confirm_cancel_msg">Bạn có chắc muốn hủy lịch hẹn của %1$s?</string>
+    <string name="confirm_delete_msg">Bạn có chắc chắn muốn xóa lịch hẹn của %1$s?</string>
     <string name="confirm_clear_msg">Xóa toàn bộ lịch hẹn? Thao tác này không thể hoàn tác.</string>
     <string name="btn_yes">Đồng ý</string>
     <string name="btn_no">Không</string>
     <string name="btn_ok">OK</string>
 
+
     <!-- Thông báo -->
     <string name="msg_booked_success">Đặt lịch thành công!</string>
     <string name="msg_updated">Đã cập nhật lịch hẹn</string>
+    <string name="msg_detele">Đã xóa lịch hẹn</string>
     <string name="msg_cancelled">Đã hủy lịch hẹn</string>
     <string name="msg_only_booked_cancel">Chỉ hủy được lịch đang ở trạng thái Sắp diễn ra</string>
     <string name="msg_sample_added">Đã thêm dữ liệu mẫu</string>
